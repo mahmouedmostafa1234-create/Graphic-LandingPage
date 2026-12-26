@@ -582,3 +582,34 @@ h1 {
     background: #fff;
     color: #06393c;
 }
+
+/* تفاصيل الكورس */
+#details {
+    padding-top: 0;
+}
+h3 {
+    margin: 40px 0 16px;
+    font-size: 26px;
+}
+.programs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.programs li {
+    padding: 10px 28px;
+    border-radius: 30px;
+    background: #03888d;
+    color: #fff95b;
+    font-weight: 700;
+    transition:
+        background-color 0.25s,
+        transform 0.25s;
+}
+.programs li:hover {
+    background: #06393c;
+    transform: translateY(-4px);
+}

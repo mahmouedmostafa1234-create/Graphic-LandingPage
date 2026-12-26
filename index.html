@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
   <link rel="stylesheet" href="Css/style.css">
 </head>
+
 <body>
   <div class="loader" id="loader" role="status" aria-label="جاري التحميل">
     <img class="loader-photo" src="Images/Main.jpeg" alt="">
@@ -18,10 +20,12 @@
   <nav class="navbar" id="navbar" aria-label="القائمة الرئيسية">
     <div class="container nav-inner">
       <a class="logo" href="#home">Nexvora academy</a>
-      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="القائمة"><span></span><span></span><span></span></button>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks"
+        aria-label="القائمة"><span></span><span></span><span></span></button>
       <ul id="navLinks">
         <li><a href="#home">الرئيسية</a></li>
         <li><a href="#about">عن المدرب</a></li>
+        <li><a href="#details">تفاصيل الكورس</a></li>
         <li><a href="#works">أعمال الطلبة</a></li>
         <li><a href="#book" class="nav-cta">احجز دلوقتي</a></li>
       </ul>
@@ -45,11 +49,31 @@
   <main>
     <section class="container section reveal" id="about">
       <h2>أنا أحمد سيد</h2>
-      <p class="bio">مدرب جرافيك ديزاين، عندي خبرة في التصميم والتدريب، ودربت أكتر من 150 طالب في المنيا والقاهرة. هدفي مش بس أعلمك تستخدم برامج التصميم، لكن كمان أساعدك تطور مستواك، وتفكر بشكل إبداعي، وتكتسب مهارات حقيقية تقدر تبدأ بيها طريقك في سوق العمل. معايا هتتعلم بالتطبيق والممارسة، وهنمشي خطوة بخطوة لحد ما تقدر تنفذ تصميماتك بنفسك وتثق في شغلك.</p>
+      <p class="bio">مدرب جرافيك ديزاين، عندي خبرة في التصميم والتدريب، ودربت أكتر من 150 طالب في المنيا والقاهرة. هدفي
+        مش بس أعلمك تستخدم برامج التصميم، لكن كمان أساعدك تطور مستواك، وتفكر بشكل إبداعي، وتكتسب مهارات حقيقية تقدر تبدأ
+        بيها طريقك في سوق العمل. معايا هتتعلم بالتطبيق والممارسة، وهنمشي خطوة بخطوة لحد ما تقدر تنفذ تصميماتك بنفسك وتثق
+        في شغلك.</p>
       <div class="stats">
         <div class="stat"><strong data-count="150">+150</strong>طالب اتدربوا معايا</div>
         <div class="stat"><strong>المنيا والقاهرة</strong>أماكن التدريب</div>
       </div>
+    </section>
+
+    <section class="container section reveal" id="details">
+      <h2>تفاصيل الكورس</h2>
+      <div class="stats">
+        <div class="stat"><strong>شهر ونص</strong>مدة الكورس</div>
+        <div class="stat"><strong>12 + 5</strong>12 سيشن أساسية و5 سيشنات تدريبية</div>
+        <div class="stat"><strong>3 ساعات</strong>مدة السيشن</div>
+        <div class="stat"><strong>2000 جنيه</strong>سعر الكورس</div>
+      </div>
+      <h3>البرامج اللي هتتعلمها</h3>
+      <ul class="programs">
+        <li>فوتوشوب</li>
+        <li>إليستريتور</li>
+        <li>إن ديزاين</li>
+        <li>AI في التصميم</li>
+      </ul>
     </section>
 
     <section class="works" id="works">
@@ -68,8 +92,9 @@
       <div class="container section booking-inner reveal">
         <div>
           <h2>احجز الكورس</h2>
-          <p>ميعاد البداية: [الميعاد]<br>المدة: [المدة]<br>السعر: [السعر]</p>
-          <p>للتواصل: <a class="phone-link" href="https://wa.me/201092225959" target="_blank" rel="noopener" dir="ltr">01092225959</a></p>
+          <p>المدة: شهر ونص<br>السعر: 2000 جنيه</p>
+          <p>للتواصل: <a class="phone-link" href="https://wa.me/201092225959" target="_blank" rel="noopener"
+              dir="ltr">01092225959</a></p>
         </div>
         <form id="bookingForm" novalidate>
           <label for="name">الاسم</label>
@@ -92,4 +117,5 @@
 
   <script src="Js/script.js"></script>
 </body>
+
 </html>
